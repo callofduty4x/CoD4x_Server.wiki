@@ -1,0 +1,11 @@
+cvar_t	*sv_modStats;
+cvar_t	*sv_authorizemode;
+cvar_t	*sv_showasranked;
+cvar_t	*sv_statusfile;
+cvar_t	*g_friendlyPlayerCanBlock;
+cvar_t	*g_FFAPlayerCanBlock;
+cvar_t	*sv_autodemorecord;
+cvar_t	*sv_demoCompletedCmd;
+cvar_t	*sv_screenshotArrivedCmd;
+cvar_t	*sv_mapDownloadCompletedCmd;
+cvar_t* sv_updatebackendname;
