@@ -2,7 +2,7 @@ CoD4X v15.9+ comes without an internal banlist.
 We have moved it out into plugins.
 The following official plugins are available for banlists, but you can write your own if you like:
 
-## legacybanlist
+# legacybanlist
 -> This plugin has the purpose to read the old banlist.dat
 -> This plugin is only needed if you had CoD4X18 server with bans before version 15.9. CoD4X17a banlists have to be discarded.
 -> The banlist is in read only mode and not used to add new bans. Just to enforce the old bans.
@@ -75,7 +75,7 @@ Steam_31:x:y is a playerid and not a steam id. Bans have only an effect when use
 
 
 
-About PlayerIDs and SteamIDs:
+# About PlayerIDs and SteamIDs:
 Every player on server has a so called player ID. It usually looks like this [U:32:xxxxxxxxxx]
 Some players have also a Steam ID which looks like this: [U:1:xxxxxxxxxx]
 Rarely the PlayerID can be equal to the SteamID.
