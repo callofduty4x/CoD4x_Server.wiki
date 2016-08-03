@@ -93,4 +93,4 @@ num score ping playerid          steamid           name                         
 --- ----- ---- ----------------- ----------------- -------------------------------- ------- ---------------------------------------------------- ----- -----
 
 
-Be aware address can be of format w.x.y.z:p or also [a:\b:c:d:e:f:g:h]:p
+Be aware address can be of format w.x.y.z:p or also [a:b:c:d:e:f:g:h]:p
