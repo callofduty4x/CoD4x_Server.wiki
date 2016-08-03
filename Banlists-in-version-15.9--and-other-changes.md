@@ -70,7 +70,7 @@ Private chat can be used by typing @@username my message
 
 It is recommended to clear nvconfig_v3.dat and manage admins only by using the plugins webinterface.
 Some commands like tempban and permban need to be added from the webinterface or the ban gets not added.
-Steam_31::x:y is a playerid and not a steam id. Bans have only an effect when used on playerIDs.
+`Steam_31:x:y` is a playerid and not a steam id. Bans have only an effect when used on playerIDs.
 
 
 
@@ -93,4 +93,4 @@ The output of the status console command has been changed to the following examp
 > --- ----- ---- ----------------- ----------------- -------------------------------- ------- ---------------------------------------------------- ----- -----
 
 
-Be aware address can be of format w.x.y.z:p or also [a:b:c:d:e:f:g:h]:p
+`Be aware address can be of format w.x.y.z:p or also [a:b:c:d:e:f:g:h]:p`
