@@ -12,7 +12,7 @@ Make sure banlist.dat is in cod4 root directory.
 Put into your server.cfg file the line: loadplugin legacybanlist
 
 
-simplebanlist
+# simplebanlist
 -> Works like the old banlist but stores playerids which is the new format and replaces GUIDs
 -> Can be used with legacybanlist together
 -> Each server needs its own banlist. Symlinking can broke it sooner or later.
@@ -22,7 +22,7 @@ Make sure banlist.dat is in cod4 root directory.
 Put into your server.cfg file the line: loadplugin simplebanlist
 -> It will create a file called banlist_v2.dat
 
-sourcebansplugin
+# sourcebansplugin
 -> Using a modified version of the SourceBans webinterface you can find for now here: https://github.com/IceNinjaman/SourceBans-Fork
 -> Requires a webserver with PHP 5.6 and a MYSQL database
 -> Allows easy managing of bans across multiple servers
