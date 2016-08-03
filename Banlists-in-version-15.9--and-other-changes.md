@@ -82,15 +82,15 @@ Rarely the PlayerID can be equal to the SteamID.
 
 The output of the status console command has been changed to the following example output:
 
-hostname: CoD4Host
-version : CoD4 X 1.8 linux-i386 build 1363 Jun 26 2016
-udp/ip  : w.x.y.z:28960
-os      : linux
-type    : dedicated server
-map     : mp_backlot
+> hostname: CoD4Host
+> version : CoD4 X 1.8 linux-i386 build 1363 Jun 26 2016
+> udp/ip  : w.x.y.z:28960
+> os      : linux
+> type    : dedicated server
+> map     : mp_backlot
 
-num score ping playerid          steamid           name                             lastmsg address                                              qport rate
---- ----- ---- ----------------- ----------------- -------------------------------- ------- ---------------------------------------------------- ----- -----
+> num score ping playerid          steamid           name                             lastmsg address                                              qport rate
+> --- ----- ---- ----------------- ----------------- -------------------------------- ------- ---------------------------------------------------- ----- -----
 
 
 Be aware address can be of format w.x.y.z:p or also [a:b:c:d:e:f:g:h]:p
