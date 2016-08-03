@@ -23,7 +23,7 @@ Put into your server.cfg file the line: loadplugin simplebanlist
 -> It will create a file called banlist_v2.dat
 
 # sourcebansplugin
--> Using a modified version of the SourceBans webinterface you can find for now here: https://github.com/IceNinjaman/SourceBans-Fork
+-> Using a modified version of the SourceBans webinterface you can find for now here: https://github.com/IceNinjaman/SourceBans-Fork/archive/v1.x.zip
 -> Requires a webserver with PHP 5.6 and a MYSQL database
 -> Allows easy managing of bans across multiple servers
 -> Is recommended when you have more than 1 Cod4 server
