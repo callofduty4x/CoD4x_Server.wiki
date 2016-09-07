@@ -4,6 +4,10 @@ Before you start with this tutorial, I assume know how to forward ports in your 
 Now you've started your very first own Cod4X server, you of course want to configure it.
 In README.md you should've noticed you could pass arguments to the binary using `+set value_name value`. Although this works, this is of course not do-able if you're going to use more options. For this you can create configuration files which are called by the server upon launch.
 
+# Setting up files the filesystem [WIP]
+CoD4 has a complex filesystem. Files can be stored at multiple locations and appear within CoD4 on the same location.
+
+
 # Configuration
 The location of this config file depends on if you're going to run mods or not. If you're going to run a server without mods place the config file in `serverlocation/main`. If your server *is* going to run mods, place it in `serverlocation/mods/modname` instead.
 
