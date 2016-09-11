@@ -1,4 +1,4 @@
-CoD4X v15.9+ comes without an internal banlist.
+CoD4X v15.9+ and v16.1+ comes without an internal banlist.
 We have moved it out into plugins.
 The following official plugins are available for banlists, but you can write your own if you like:
 
