@@ -37,7 +37,9 @@ set sourcebans_identkey "YourSecretKey"
 loadplugin sourcebansplugin
 
 Install the webinterface you can find in directory "web" by uploading its content to https://yoursite.com/sourcebans
+
 Ignore all content located in "game/addons/sourcemod". This is not part of the setup here. (Only needed for sourceengine servers)
+
 Make sure all uploaded files are owned by the webserver/PHP-Engine user.
 Create a new MySQL database. Something like this usually does it:
 
