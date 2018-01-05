@@ -2,7 +2,7 @@
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public inline void `[`trap_Com_Printf`](#traps_8h_1a30c3569b154b66959498b59c888e9df3)`(const char *const Format_,...)`            | 
+`public inline void `[`trap_Com_Printf`](#traps_8h_1a30c3569b154b66959498b59c888e9df3)`(const char *const Format_,...)`            | Print formatted message to a console window.
 `public inline void `[`trap_Com_Error`](#traps_8h_1a581a813a5f0012542ff3316b0b608c95)`(const char *const Error_,...)`            | 
 `public inline void `[`trap_Com_PrintError`](#traps_8h_1af4e593fd172a28484dadc37f0bb65df6)`(const char *const Fmt_,...)`            | 
 `public inline void `[`trap_Com_DPrintf`](#traps_8h_1a7abfab9383670161a423af928662e780)`(const char *const Format_,...)`            | 
@@ -18,6 +18,11 @@
 ## Members
 
 #### `public inline void `[`trap_Com_Printf`](#traps_8h_1a30c3569b154b66959498b59c888e9df3)`(const char *const Format_,...)` 
+
+Print formatted message to a console window.
+
+#### Parameters
+* `Format_` - Format of message similar to `printf` function.
 
 #### `public inline void `[`trap_Com_Error`](#traps_8h_1a581a813a5f0012542ff3316b0b608c95)`(const char *const Error_,...)` 
 
